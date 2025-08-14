@@ -1,8 +1,8 @@
 import numpy as np
-from pyquil import Program
+from pyquil.quil import Program
 from pyquil.api import QuantumComputer, get_qc
 
-from grove.alpha.jordan_gradient.gradient_utils import (binary_float_to_decimal_float,
+from gradient_utils import (binary_float_to_decimal_float,
                                                         measurements_to_bf)
 from grove.alpha.phaseestimation.phase_estimation import phase_estimation
 
